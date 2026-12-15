@@ -1,11 +1,11 @@
 {
-  "version": "1.0.98",
-  "notes": "Under Control v1.0.98",
-  "pub_date": "2026-11-05T05:44:30Z",
+  "version": "1.0.99",
+  "notes": "Under Control v1.0.99",
+  "pub_date": "2026-12-15T15:28:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTElSSHUxWEE3UGZwditoa01vQ1YrRjBkbmRUbktwdjVYM08yOFo3c252TXVFY1IrQ1VHY1Z0Z2FpZ3lhNCs3Ulk1aFBEbnJrMTNQUVJSaG55U0gzekZ2MWRLbGVjMGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODU3NDYxCWZpbGU6VW5kZXIgQ29udHJvbF8xLjAuOThfeDY0LXNldHVwLmV4ZQpnTENnbTdjWEErcm4yYWwxdkg1YXQ2K1JNVURxVEU4S0FmUmVHbkYzc1pHTGdjYkY4dUx0OGV0MEYzTEY4bTdQdXZVUk54Z0pta29XRVBnbjgyaHVDUT09Cg==",
-      "url": "https://the-contrast.github.io/under-control-releases/downloads/v1.0.98/Under_Control_1.0.98_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTElSSHUxWEE3UGNPN3FQWXlIRnptN2R3T2pJMXZQYmI0bnJUMzM4NDRZLzdPamF1T1NGQ0ZJZ2t4RlRGbkIvMVFtV0xhcTVVbjEvK1VCOFVleTY0N3lxV1BoTVZyblFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ4NDc1CWZpbGU6VW5kZXIgQ29udHJvbF8xLjAuOTlfeDY0LXNldHVwLmV4ZQphdFk4M0ZIYlZTcCtOb1VSWk1FOHNmTzd0OGJzd0FlbUg1NFFMSHhVVTBkWjdjMnFqUFFGNWk5YlJ1aEtPcWVwMWxYdjd1TlNIMTdxcFRPOG1HRHpDQT09Cg==",
+      "url": "https://the-contrast.github.io/under-control-releases/downloads/v1.0.99/Under_Control_1.0.99_x64-setup.exe"
     }
   }
 }
