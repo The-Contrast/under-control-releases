@@ -1,11 +1,11 @@
 {
-  "version": "1.0.101",
-  "notes": "Under Control v1.0.101",
-  "pub_date": "2026-12-23T13:36:11Z",
+  "version": "1.0.102",
+  "notes": "Under Control v1.0.102",
+  "pub_date": "2026-12-24T09:17:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTElSSHUxWEE3UGVWQnVTb0I1dHpEMzFRSU5DTjVjTDZkUG1kQVQyYTdCbUFTZW9yRzI5YW9kR1VBUFRRMW95YmhVQndVdkdmckQrMkI3VkNmek0xcWxLQjVjbEVjNUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMyOTYzCWZpbGU6VW5kZXIgQ29udHJvbC5hcHAudGFyLmd6Cm9rQ3pDdjl5NHZGTEVEcnlZWDlDMXhxay9YcEhQZ0FwY3BlTVlZNnZyenh3OGszNExSYWoyK0lqaGNsQldsV0lvNGtGY0FGTmRaZVJDdjJsaGVNaUFBPT0K",
-      "url": "https://the-contrast.github.io/under-control-releases/downloads/v1.0.101/Under_Control.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTElSSHUxWEE3UFIydVVaOWwxQUJhMUVtVGlzVjlxc3Rjbk50QWJFS1M4c21QYkhQUDNxU05HOW1RL3VZbWZKZzFraXgyZUNuS28zcXU3NGRMUGZITDhZdnY3elVSS3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAzODM0CWZpbGU6VW5kZXIgQ29udHJvbC5hcHAudGFyLmd6CktxUjVKMXR3MzN2N2Z6ZVppWlUrWmlPMFdPM1VRQmpWVmgxNGNXZnBqem5raGEzRHh0UTd5RnZqRlVncXQ4UisvcGlSVVBjOEdHM2U0NDRzSzNjUERBPT0K",
+      "url": "https://the-contrast.github.io/under-control-releases/downloads/v1.0.102/Under_Control.app.tar.gz"
     }
   }
 }
